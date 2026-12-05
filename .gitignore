@@ -1,0 +1,11 @@
+# sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp
+
+# rascunhos e fotos de conferência ficam fora da pasta
+*.png
+*.log
+node_modules/
